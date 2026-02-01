@@ -4,13 +4,13 @@ void selection_sort(int arr[],int n,int i){
     if(i==n){
         return ;
     }
-    int min=arr[i];
+    int min=i;
     for(int j=i;j<n;j++){
-        if(arr[j]<min){
-            swap(arr[i],arr[j]);
-            min=arr[i];
+        if(arr[j]<arr[min]){
+            min=j;
         }
     }
+    swap(arr[i],arr[min]);
     selection_sort(arr,n,i+1);  
 }
 int main(){
